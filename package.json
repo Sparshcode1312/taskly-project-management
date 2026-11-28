@@ -1,0 +1,28 @@
+{
+  "name": "project-management-tool",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Production-quality collaborative project management application",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace=server run dev",
+    "dev:client": "npm --workspace=client run dev",
+    "build": "npm --workspace=server run build && npm --workspace=client run build",
+    "typecheck": "npm --workspace=server run typecheck && npm --workspace=client run typecheck",
+    "test": "npm --workspace=server run test && npm --workspace=client run test",
+    "db:generate": "npm --workspace=server run db:generate",
+    "db:migrate": "npm --workspace=server run db:migrate",
+    "db:push": "npm --workspace=server run db:push",
+    "db:studio": "npm --workspace=server run db:studio"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1"
+  },
+  "overrides": {
+    "deepmerge-ts": "^8.0.1",
+    "effect": "^3.22.1"
+  }
+}

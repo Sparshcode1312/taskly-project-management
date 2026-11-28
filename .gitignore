@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+dist/
+build/
+client/dist/
+server/dist/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+client/.env
+client/.env.local
+server/.env
+server/.env.local
+
+# Prisma generated client / local artifacts
+server/prisma/*.db
+server/prisma/*.db-journal
+
+# Logs & coverage
+logs/
+*.log
+npm-debug.log*
+coverage/
+client/coverage/
+server/coverage/
+
+# IDE & OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
